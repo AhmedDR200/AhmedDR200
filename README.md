@@ -1,196 +1,207 @@
+<div align="center">
 
-<img src="assets/hero.svg" alt="ahmed@github:~$ whoami — Ahmed Magdy, Backend Engineer · Node.js · NestJS · Express.js" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:123524,100:238636&height=220&section=header&text=Ahmed%20Magdy&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%2F%20Software%20Developer&descSize=17&descAlignY=60"/>
 
-<table>
-  <tr>
-    <td width="38%" valign="top">
-      <img src="assets/portrait.svg" alt="ASCII portrait of Ahmed Magdy" width="100%"/>
-    </td>
-    <td width="62%" valign="top">
+<a href="https://magdy.digital">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=850&lines=%24+whoami;%3E+Backend+Engineer;%3E+Node.js+%7C+NestJS+%7C+TypeScript;%3E+Building+Scalable+Backend+Systems;%3E+Turning+Complexity+Into+Simplicity;%3E+Always+Learning.+Always+Building." alt="Typing SVG"/>
+</a>
 
-location Egypt<br/>
-work     Freelance backend engineer<br/>
-study    Software Engineering, Mansoura University<br/>
-email    [alshwwhy212@gmail.com](mailto:alshwwhy212@gmail.com)<br/>
-web      [magdy.digital](https://magdy.digital)<br/>
-resume   [flowcv.com/resume](https://flowcv.com/resume/srkw1oiilq)
+<br/>
 
-<img src="assets/stats.svg" alt="GitHub stats: streaks, contributions and monthly activity" width="100%"/>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=39D353)](https://magdy.digital)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D353)](https://linkedin.com/in/am412002)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-0D1117?style=for-the-badge&logo=leetcode&logoColor=39D353)](https://leetcode.com/AhmedDR200)
+[![Email](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=39D353)](mailto:alshwwhy212@gmail.com)
+[![Resume](https://img.shields.io/badge/RESUME-0D1117?style=for-the-badge&logo=readthedocs&logoColor=39D353)](https://flowcv.com/resume/srkw1oiilq)
 
-</td>
-  </tr>
-</table>
+<img src="https://komarev.com/ghpvc/?username=AhmedDR200&label=PROFILE+VIEWS&color=238636&style=flat-square"/>
 
-<img src="assets/contributions.svg" alt="GitHub contribution heatmap for the last 12 months" width="100%"/>
+</div>
 
-<img src="assets/stack.svg" alt="Tech stack: TypeScript, JavaScript, Python, Node.js, NestJS, Express.js, PostgreSQL, MongoDB, SQLite, Prisma, Sequelize, Docker, Git, Render, Vercel, Postman, ESLint" width="100%"/>
+---
+
+## `01` — About Me
+
+<img align="right" width="140" src="https://github.com/AhmedDR200.png?size=300" alt="Ahmed Magdy"/>
+
+I'm a **Backend Engineer** passionate about building reliable, scalable, and maintainable software systems.
+
+My work focuses on backend architecture, API development, database performance, and solving complex engineering problems with simple, effective solutions.
+
+I believe great software is not just about making things work — it's about making them work reliably at scale.
+
+```typescript
+const ahmed = {
+  role: "Backend Engineer",
+  location: "Egypt",
+  education: "Software Engineering — Mansoura University",
+  specialization: ["Node.js", "NestJS", "TypeScript"],
+  interests: [
+    "System Design",
+    "Distributed Systems",
+    "Software Architecture",
+    "Database Optimization",
+    "Developer Experience"
+  ],
+  philosophy: "Build with purpose. Scale with confidence."
+};
+```
+
+---
+
+## `02` — Engineering Focus
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzM5ZDM1MyIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4K)](https://linkedin.com/in/am412002)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=39d353)](https://leetcode.com/AhmedDR200)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=39d353)](https://magdy.digital)
-[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353)](mailto:alshwwhy212@gmail.com)
+| Domain | Focus |
+|:---|:---|
+| **Backend Engineering** | REST APIs, business logic, modular architecture |
+| **System Design** | Scalability, distributed systems, reliability |
+| **Database Engineering** | Data modeling, indexing, query optimization |
+| **Software Architecture** | Clean Architecture, SOLID, design patterns |
+| **Security** | Authentication, authorization, secure APIs |
+| **Infrastructure** | Docker, CI/CD, cloud deployment |
 
 </div>
 
+---
 
-make it more more more prooooooooooo and animated
-…
+## `03` — Technology Stack
 
-Worked for 6m 19s
-I would turn your GitHub profile into a premium backend engineer portfolio with a living terminal interface, rather than a traditional README full of badges and statistics.
+<div align="center">
 
-I've created a complete redesigned version using your existing GitHub dark theme and green accents.
+### Languages
 
-01 / New animated hero
-Redesigned GitHub hero preview
-The actual SVG includes:
+<img src="https://skillicons.dev/icons?i=ts,js,py&theme=dark" alt="Languages"/>
 
-Animated typing effect for your job title.
+### Backend & Frameworks
 
-Blinking terminal cursor.
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express&theme=dark" alt="Backend"/>
 
-Moving network data packets.
+### Databases & ORM
 
-Pulsating system indicators.
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,prisma,sequelize&theme=dark" alt="Databases"/>
 
-Animated system scanning.
+### DevOps & Development Tools
 
-Reduced-motion accessibility support.
+<img src="https://skillicons.dev/icons?i=docker,linux,git,github,postman,vercel&theme=dark" alt="Development tools"/>
 
-02 / Complete redesign
-Developer identity
+### Engineering Principles
 
-Professional terminal interface with your name, specialization and core technologies.
-
-Animated system architecture
-
-Live data-flow visualization between clients, APIs, authentication, services and databases.
-
-Engineering expertise
-
-Dedicated sections for backend architecture, security, database optimization and API engineering.
-
-GitHub analytics
-
-Your existing statistics, contribution heatmap, technology stack and ASCII portrait.
-
-Animated footer
-
-Moving signal lines and a blinking terminal cursor.
-
-03 / Download the complete version
-Magdy — GitHub Profile
-README.md + 3 custom animated SVG assets
-No additional animation dependencies or API keys
-Individual files:
-
-File
-
-Download
-
-README.md
-
-Download
-
-Animated hero
-
-Download
-
-Animated architecture
-
-Download
-
-Animated footer
-
-Download
-
-04 / Installation
-Extract the ZIP into your existing GitHub profile repository. Your final directory should look like this:
-
-profile-repository/
-│
-├── README.md
-│
-└── assets/
-    ├── hero-animated.svg          NEW
-    ├── architecture-animated.svg  NEW
-    ├── footer-animated.svg        NEW
-    ├── portrait.svg
-    ├── stats.svg
-    ├── contributions.svg
-    └── stack.svg
-Then push your changes:
-
-git add .
-git commit -m "feat: redesign animated developer profile"
-git push
-
-05 / Technical details
-Pure SVG and CSS keyframe animations.
-
-Vector quality at any resolution.
-
-No JavaScript.
-
-No animation service dependencies.
-
-Lightweight assets.
-
-Accessible static fallback.
-
-GitHub-style dark palette.
-
-I've tested the new SVGs and their animations in Chromium. I haven't tested them inside your live GitHub repository, and your four existing SVG assets need to remain in place because their original files weren't attached.
-
-The design philosophy is to make your profile communicate backend engineer, system designer and software professional — not simply someone who knows a collection of programming languages.
-
-
-README.md
-Document
-
-hero-animated.svg
-Image
-
-architecture-animated.svg
-Image
-
-footer-animated.svg
-Image
-it is a personal readme just give me the md file
-Download README.md
-
-Professional, animated, and GitHub-compatible. Uses your existing SVG assets and a hosted typing animation. No additional files required.
-
-
-README.md
-Document
-
-
-
-
-<!-- Personal GitHub profile README. Uses existing local assets and a hosted animated typing SVG. --> <p align="center"> <img src="assets/hero.svg" alt="Ahmed Magdy — Backend Engineer. Node.js, NestJS, TypeScript and PostgreSQL." width="100%" /> </p><p align="center"> <a href="https://magdy.digital"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;pause=1200&amp;color=39D353&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Backend+Engineer+%7C+Node.js+%26+TypeScript;Building+reliable+APIs+and+scalable+systems;Clean+architecture.+Secure+by+design.;Always+learning.+Always+building." alt="Backend Engineer — animated introduction" /></a> </p><div align="center">
-
-
-
-
-
+![SOLID](https://img.shields.io/badge/SOLID-0D1117?style=for-the-badge&logoColor=39D353)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-0D1117?style=for-the-badge)
+![Microservices](https://img.shields.io/badge/Microservices-0D1117?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge)
+![Design Patterns](https://img.shields.io/badge/Design_Patterns-0D1117?style=for-the-badge)
+![System Design](https://img.shields.io/badge/System_Design-0D1117?style=for-the-badge)
 
 </div>
-01 / About
-<table> <tr> <td width="32%" valign="top"> <img src="assets/portrait.svg" alt="ASCII portrait of Ahmed Magdy" width="100%" /> </td> <td width="68%" valign="top"> <h3>Engineering beyond the endpoint.</h3> <p>I'm a freelance backend engineer focused on building reliable APIs, maintainable services and well-structured data systems. I enjoy turning complex requirements into simple, practical software.</p> <p><code>location</code> Egypt<br /> <code>role&nbsp;&nbsp;&nbsp;&nbsp;</code> Freelance Backend Engineer<br /> <code>education</code> Software Engineering, Mansoura University</p> <p><strong>Core focus:</strong> API design · System architecture · Data modeling · Performance · Security</p> </td> </tr> </table>
-02 / Engineering focus
-Area	Focus
-Backend architecture	Modular services, dependency injection, SOLID principles
-API engineering	REST APIs, authentication, authorization, validation
-Data engineering	Relational and document databases, indexing, query optimization
-Reliability	Error handling, performance, maintainability, secure defaults
-03 / Technology stack
-<img src="assets/stack.svg" alt="TypeScript, JavaScript, Python, Node.js, NestJS, Express.js, PostgreSQL, MongoDB, SQLite, Prisma, Sequelize, Docker, Git, Render, Vercel, Postman and ESLint." width="100%" />
-04 / GitHub activity
-<img src="assets/stats.svg" alt="GitHub statistics, streaks, contributions and monthly activity." width="100%" /><img src="assets/contributions.svg" alt="GitHub contribution heatmap for the last 12 months." width="100%" />
-05 / Let's build something
-I'm interested in backend engineering, meaningful software and challenging technical problems. For collaboration or freelance opportunities, reach out via email or LinkedIn.
 
-<div align="center"> <sub>Design thoughtfully. Build reliably. Keep improving.</sub> </div>
+---
+
+## `04` — How I Think About Systems
+
+```mermaid
+flowchart LR
+    A[Client] --> B[API Gateway]
+    B --> C[Authentication]
+    C --> D[Backend Services]
+    D --> E[(Database)]
+    D --> F[(Cache)]
+    D --> G[Message Queue]
+    G --> H[Background Workers]
+    H --> E
+
+    classDef service fill:#0d1117,stroke:#39d353,color:#ffffff
+    classDef storage fill:#123524,stroke:#39d353,color:#ffffff
+
+    class A,B,C,D,G,H service
+    class E,F storage
+```
+
+<div align="center">
+
+**Secure by design · Modular by default · Scalable by intention**
+
+</div>
+
+---
+
+## `05` — GitHub Analytics
+
+<div align="center">
+
+<img width="85%" src="https://streak-stats.demolab.com?user=AhmedDR200&theme=github-dark-blue&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
+
+</div>
+
+### Contribution History
+
+<div align="center">
+
+<img width="100%" src="https://ghchart.rshah.org/39d353/AhmedDR200" alt="GitHub Contribution History"/>
+
+</div>
+
+---
+
+## `06` — Engineering Workflow
+
+```text
+01  Understand the problem
+02  Define the requirements
+03  Design the architecture
+04  Build the simplest reliable solution
+05  Test, measure and optimize
+06  Deploy, monitor and iterate
+```
+
+<div align="center">
+
+![Architecture](https://img.shields.io/badge/Architecture-Design_First-238636?style=flat-square)
+![Code](https://img.shields.io/badge/Code-Clean_%26_Maintainable-238636?style=flat-square)
+![Performance](https://img.shields.io/badge/Performance-Measure_%26_Optimize-238636?style=flat-square)
+![Security](https://img.shields.io/badge/Security-By_Design-238636?style=flat-square)
+
+</div>
+
+---
+
+## `07` — Beyond the Code
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=4000&pause=1500&color=39D353&center=true&vCenter=true&width=850&lines=Good+code+solves+problems.;Great+architecture+prevents+them.;Complexity+is+easy.+Simplicity+is+engineering.;Learn.+Build.+Break.+Improve." alt="Engineering philosophy"/>
+
+</div>
+
+---
+
+## `08` — Let's Connect
+
+<div align="center">
+
+Interested in backend engineering, software architecture,
+technical collaboration, or building something meaningful?
+
+<br/>
+
+<a href="https://magdy.digital">
+  <img src="https://img.shields.io/badge/Explore_My_Portfolio-238636?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="mailto:alshwwhy212@gmail.com">
+  <img src="https://img.shields.io/badge/Get_In_Touch-0D1117?style=for-the-badge&logo=gmail&logoColor=39D353"/>
+</a>
+
+<br/><br/>
+
+<sub>ENGINEER BY PROFESSION. BUILDER BY NATURE.</sub>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=2000&color=8B949E&center=true&vCenter=true&width=500&lines=%24+systemctl+status+ahmed;%3E+Status%3A+Active;%3E+Process%3A+Building+the+next+thing..."/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:123524,100:238636&height=120&section=footer"/>
+
+</div>

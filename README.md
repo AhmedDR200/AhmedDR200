@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner-animated.svg" width="100%" alt="Ahmed Magdy — Backend Engineer. Node.js, NestJS, TypeScript."/>
+<img src="assets/banner-animated.svg" width="100%" alt="Ahmed Magdy — Backend Engineer. Node.js, NestJS, TypeScript."/>
 
 <br/>
 

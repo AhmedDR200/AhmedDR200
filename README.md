@@ -50,6 +50,11 @@ Software Engineering, Mansoura University. Based in Egypt. I work mostly in **Ty
   <img src="assets/activity-light.svg" width="100%" alt="GitHub activity over the last 365 days, updated daily.">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/insights-dark.svg">
+  <img src="assets/insights-light.svg" width="100%" alt="Field notes: commits, pull requests, reviews, issues and private contributions this year; chronotype from commit hours; favorite weekday; what commits are made of; languages by share; longest streak and longest break; years on GitHub and the word I commit most.">
+</picture>
+
 ### Let's connect
 
 Interested in backend engineering, software architecture, technical collaboration, or building something meaningful? [Email me](mailto:alshwwhy212@gmail.com), or see the full story at [magdy.digital](https://magdy.digital).

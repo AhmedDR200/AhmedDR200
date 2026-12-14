@@ -5,14 +5,14 @@ Usage:
   python scripts/generate.py AhmedDR200 --demo     # fake contribution data, for previewing
 
 Writes assets/<name>-dark.svg and assets/<name>-light.svg for:
-  header, stack, system, protocol, activity, footer, and one btn-* per link.
+  header, stack, system, protocol, activity, insights, footer, and one btn-* per link.
 
 The look follows magdy.digital's lab theme: green-black ink, one mint accent,
 Anton for display, Archivo for text, JetBrains Mono for labels. Fonts live in
 fonts/ and are subset into each SVG (fontTools), so every figure renders in its
 real typeface on GitHub without loading anything from outside.
 """
-import base64, io, json, math, os, random, sys, urllib.request
+import base64, io, json, math, os, random, sys, urllib.error, urllib.parse, urllib.request
 from collections import OrderedDict
 from datetime import date, datetime, timedelta, timezone
 from xml.sax.saxutils import escape
@@ -600,6 +600,341 @@ def activity(T, days):
     return d.render()
 
 
+# ---- INSIGHTS --------------------------------------------------------------
+# Field notes: counts from the contribution collection, and a few readings of
+# public commits (hour, weekday, message) and owned repositories (languages).
+# Only public data and totals are drawn; no private repo name or message is.
+
+IQUERY = """
+query($login:String!){
+  user(login:$login){
+    createdAt
+    followers{ totalCount }
+    repositories(ownerAffiliations:OWNER, isFork:false, first:100){
+      totalCount
+      nodes{ stargazerCount languages(first:10){ edges{ size node{ name } } } }
+    }
+    contributionsCollection{
+      totalCommitContributions totalPullRequestContributions
+      totalPullRequestReviewContributions totalIssueContributions
+      restrictedContributionsCount
+    }
+  }
+}"""
+
+STOP = set("""a an and are as at be been but by for from has have in into is it its of on or so the this that to was
+were with when what why how not no yes all any can will just now new more also than then there their our your you
+we i me my via per use using used make made get got set out off up down over only very own each both same such
+skip actions action merge merged pull request branch main master update updated updates fix fixes fixed feat feature
+add added adds chore refactor docs doc wip test tests style readme initial commit version bump release ci build""".split())
+
+SYMBOLS = {"TypeScript": "Ts", "JavaScript": "Js", "Python": "Py", "CSS": "Cs", "HTML": "Ht", "SCSS": "Sc",
+           "Shell": "Sh", "Dockerfile": "Df", "Go": "Go", "Java": "Jv", "Dart": "Dt", "Pug": "Pu", "EJS": "Ej"}
+
+
+def gh_get(url, token, tries=4):
+    """GET with a polite wait when the search API's rate limit (30 a minute) says so."""
+    import time
+    req = urllib.request.Request(url, headers={"Authorization": f"bearer {token}", "User-Agent": "profile-figures",
+                                               "Accept": "application/vnd.github+json"})
+    for k in range(tries):
+        try:
+            return json.load(urllib.request.urlopen(req))
+        except urllib.error.HTTPError as e:
+            if e.code not in (403, 429) or k == tries - 1:
+                raise
+            reset = e.headers.get("Retry-After") or max(0, int(e.headers.get("X-RateLimit-Reset", 0)) - int(time.time()))
+            time.sleep(min(65, int(reset or 20) + 1))
+
+
+def fetch_insights():
+    if DEMO:
+        random.seed(3)
+        commits = [(datetime(2026, 1, 1) + timedelta(hours=random.gauss(23, 4) % 24, days=random.randint(0, 300)),
+                    random.choice(["feat: add orders api", "fix: token refresh", "refactor: payments module",
+                                   "docs: readme", "fix: calendar timezone", "Calendar: booking slots"]))
+                   for _ in range(400)]
+        return dict(created=date(2021, 11, 14), followers=44, repos=50, stars=30,
+                    langs=[("TypeScript", .71), ("JavaScript", .10), ("CSS", .10), ("Python", .02)],
+                    counts=dict(commits=47, prs=18, reviews=0, issues=1, private=806), commits=commits)
+    token = os.environ["GITHUB_TOKEN"]
+    body = json.dumps({"query": IQUERY, "variables": {"login": USER}}).encode()
+    req = urllib.request.Request("https://api.github.com/graphql", body,
+                                 {"Authorization": f"bearer {token}", "Content-Type": "application/json"})
+    u = json.load(urllib.request.urlopen(req))["data"]["user"]
+    c = u["contributionsCollection"]
+    sizes, stars = {}, 0
+    for r in u["repositories"]["nodes"]:
+        stars += r["stargazerCount"]
+        for e in r["languages"]["edges"]:
+            sizes[e["node"]["name"]] = sizes.get(e["node"]["name"], 0) + e["size"]
+    tot = sum(sizes.values()) or 1
+    langs = sorted(((k, v / tot) for k, v in sizes.items()), key=lambda kv: -kv[1])
+    commits = []
+    try:  # public commits only, newest first, up to 1000
+        for page in range(1, 11):
+            q = urllib.parse.quote(f"author:{USER} is:public")
+            res = gh_get(f"https://api.github.com/search/commits?q={q}&sort=author-date&per_page=100&page={page}", token)
+            for it in res.get("items", []):
+                when = datetime.fromisoformat(it["commit"]["author"]["date"].replace("Z", "+00:00"))
+                commits.append((when, it["commit"]["message"].split("\n")[0]))
+            if len(res.get("items", [])) < 100:
+                break
+    except Exception as e:  # search is a bonus: the card says so if it is missing
+        print("commit search skipped:", e)
+    return dict(created=date.fromisoformat(u["createdAt"][:10]), followers=u["followers"]["totalCount"],
+                repos=u["repositories"]["totalCount"], stars=stars, langs=langs,
+                counts=dict(commits=c["totalCommitContributions"], prs=c["totalPullRequestContributions"],
+                            reviews=c["totalPullRequestReviewContributions"], issues=c["totalIssueContributions"],
+                            private=c["restrictedContributionsCount"]), commits=commits)
+
+
+KINDS = [  # checked in order; the first group with a word in the message wins
+    ("fix", "fix fixes fixed fixing bug bugs hotfix broken repair correct patch resolve resolves crash"),
+    ("refactor", "refactor refactoring refactored clean cleanup rename simplify extract restructure reorganize "
+                 "declutter revamp split tidy"),
+    ("upkeep", "readme docs doc documentation bump chore ci test tests lint typo initial merge format formatting "
+               "deploy config configs edits stats"),
+    ("feat", "add adds added new implement implements introduce support create enable build feat feature features "
+             "embed prepare launch"),
+]
+
+
+def kind_of(msg):
+    words = set("".join(ch if ch.isalnum() else " " for ch in msg.lower()).split())
+    for kind, keys in KINDS:
+        if words & set(keys.split()):
+            return kind
+    return "other"
+
+
+def fit(text, font, size, width, ls=0):
+    """Largest size up to `size` at which text fits in width."""
+    w = advance(font, text, size, ls)
+    return size if w <= width else round(size * width / w, 1)
+
+
+def insights(T, days, I):
+    W = 1000
+    cw_, ch_, gap = 296, 232, 16
+    top = 196
+    H = top + 2 * ch_ + gap + 64
+    d = Doc(W, H, T, "Field notes: contribution breakdown, when I commit, which weekday I ship, what my commits "
+                     "are made of, the languages in my repositories, and how long I have been on GitHub.")
+    card(d)
+    d.css.append("@keyframes gin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}"
+                 ".g{animation:gin .7s cubic-bezier(.2,.7,.2,1) both}"
+                 "@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}"
+                 ".bar{transform-box:fill-box;transform-origin:50% 100%;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}")
+    fig_head(d, "06", "Field notes", "Real data · redrawn daily")
+
+    # counters
+    c = I["counts"]
+    stats = [("COMMITS", c["commits"], "public, this year"), ("PULL REQUESTS", c["prs"], "opened"),
+             ("REVIEWS", c["reviews"], "given"), ("ISSUES", c["issues"], "filed"),
+             ("CLASSIFIED", c["private"], "in private repos")]
+    colw = (W - 80) / len(stats)
+    for i, (label, val, sub) in enumerate(stats):
+        x = 40 + i * colw + (0 if i == 0 else 20)
+        if i:
+            d.add(f'<line x1="{40 + i * colw:.1f}" y1="84" x2="{40 + i * colw:.1f}" y2="160" stroke="{T["line"]}"/>')
+        d.text(x, 94, label, size=9.5, fill=T["mint"] if label == "CLASSIFIED" else T["smoke"], ls=1.6)
+        if label == "CLASSIFIED":  # a redaction bar behind the number, for the joke
+            vw = advance("display", f"{val:,}", 40)
+            d.add(f'<rect x="{x - 4}" y="{108}" width="{vw + 8:.1f}" height="40" fill="{T["mint"]}" opacity=".12"/>')
+        d.text(x, 140, f"{val:,}", font="display", size=40, fill=T["ink"])
+        d.text(x, 158, sub, size=9, fill=T["dim"], ls=.6)
+
+    cards = []
+
+    def panel(i, code, label):
+        col, row = i % 3, i // 3
+        x, y = 40 + col * (cw_ + gap), top + row * (ch_ + gap)
+        if cards:
+            d.add("</g>")
+        d.add(f'<g class="g" style="animation-delay:{.08 * i:.2f}s">')
+        d.add(f'<rect x="{x + .5}" y="{y + .5}" width="{cw_ - 1}" height="{ch_ - 1}" rx="6" fill="{T["panel"]}" '
+              f'stroke="{T["line2"]}"/>')
+        d.text(x + 18, y + 28, label, size=9.5, fill=T["smoke"], ls=1.8)
+        d.text(x + cw_ - 18, y + 28, code, font="mono-bold", size=9.5, fill=T["mint"], anchor="end", ls=1)
+        cards.append(1)
+        return x, y
+
+    def verdict(x, y, s, size=30, color=None):
+        d.text(x + 18, y + 70, s, font="display", size=fit(s, "display", size, cw_ - 36), fill=color or T["ink"])
+
+    def caption(x, y, lines, y0=None):
+        y0 = y0 or (y + ch_ - 20 - 17 * (len(lines) - 1))
+        for k, ln in enumerate(lines):
+            d.text(x + 18, y0 + k * 17, ln, font="text", size=12.5, fill=T["smoke"])
+
+    commits = I["commits"]
+    n = len(commits)
+
+    # 1. chronotype: a 24-hour clock of commit times, in the committer's own time zone
+    x, y = panel(0, "06.1", "CHRONOTYPE")
+    hours = [0] * 24
+    for when, _ in commits:
+        hours[when.hour] += 1
+    if n:
+        peak = max(range(24), key=lambda h: hours[h])
+        night = sum(hours[h] for h in (22, 23, 0, 1, 2, 3, 4)) / n
+        kind = ("NIGHT OWL" if peak in (22, 23, 0, 1, 2, 3, 4) else "EARLY BIRD" if peak in (5, 6, 7, 8)
+                else "DAY SHIFT" if peak in range(9, 18) else "EVENING SHIFT")
+        verdict(x, y, kind, color=T["mint"])
+        caption(x, y, [f"Peak hour: {peak:02d}:00.", f"{night:.0%} of commits land", "after 10 pm or", "before 5 am."],
+                y0=y + 100)
+        ccx, ccy, r0 = x + cw_ - 74, y + 148, 13
+        mxh = max(hours) or 1
+        d.add(f'<circle cx="{ccx}" cy="{ccy}" r="{r0 + 40}" fill="none" stroke="{T["line"]}"/>')
+        d.add(f'<circle cx="{ccx}" cy="{ccy}" r="{r0 - 4}" fill="none" stroke="{T["line"]}"/>')
+        for h in range(24):
+            a = math.radians(h * 15 - 90)
+            ln = 3 + 34 * hours[h] / mxh
+            x1, y1 = ccx + r0 * math.cos(a), ccy + r0 * math.sin(a)
+            x2, y2 = ccx + (r0 + ln) * math.cos(a), ccy + (r0 + ln) * math.sin(a)
+            col = T["mint"] if h == peak else T["line2"] if hours[h] == 0 else T["heat"][3]
+            d.add(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{col}" '
+                  f'stroke-width="4" stroke-linecap="round"/>')
+        for h, lbl in ((0, "00"), (6, "06"), (12, "12"), (18, "18")):
+            a = math.radians(h * 15 - 90)
+            d.text(ccx + (r0 + 49) * math.cos(a), ccy + (r0 + 49) * math.sin(a) + 3, lbl, size=8.5,
+                   fill=T["dim"], anchor="middle")
+    else:
+        verdict(x, y, "UNKNOWN")
+        caption(x, y, ["Commit search was unavailable", "on this run."])
+
+    # 2. week rhythm, from the contribution calendar
+    x, y = panel(1, "06.2", "WEEK RHYTHM")
+    wd = [0] * 7  # Sunday first
+    for k, v in days.items():
+        wd[(date.fromisoformat(k).weekday() + 1) % 7] += v
+    names = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+    best = max(range(7), key=lambda i: wd[i])
+    tot = sum(wd) or 1
+    weekend = (wd[5] + wd[6]) / tot
+    verdict(x, y, f"{names[best].upper()} PERSON")
+    caption(x, y, [f"{names[best]}s are for shipping.", f"Weekend (Fri–Sat) share: {weekend:.0%}."], y0=y + 96)
+    bw, bg_ = 26, 11
+    bx = x + (cw_ - (7 * bw + 6 * bg_)) / 2
+    base = y + ch_ - 34
+    mxw = max(wd) or 1
+    for i in range(7):
+        hgt = max(3, 66 * wd[i] / mxw)
+        col = T["mint"] if i == best else T["heat"][2] if i not in (5, 6) else T["line2"]
+        d.add(f'<rect class="bar" style="animation-delay:{.4 + .05 * i:.2f}s" x="{bx + i * (bw + bg_):.1f}" '
+              f'y="{base - hgt:.1f}" width="{bw}" height="{hgt:.1f}" rx="2" fill="{col}"/>')
+        d.text(bx + i * (bw + bg_) + bw / 2, base + 16, "SMTWTFS"[i], size=9, fill=T["dim"], anchor="middle")
+
+    # 3. commit diet: what the messages say
+    x, y = panel(2, "06.3", "COMMIT DIET")
+    kinds = {"feat": 0, "fix": 0, "refactor": 0, "upkeep": 0, "other": 0}
+    words = {}
+    for _, msg in commits:
+        kinds[kind_of(msg)] += 1
+        for w in "".join(ch if ch.isalnum() else " " for ch in msg.lower()).split():
+            if len(w) >= 4 and w not in STOP and not w.isdigit():
+                words[w] = words.get(w, 0) + 1
+    if n:
+        fx, ft = kinds["fix"], kinds["feat"]
+        ratio = fx / ft if ft else float("inf")
+        verdict(x, y, "THE FIXER" if ratio > 1.2 else "THE BUILDER" if ratio < .8 else "BALANCED DIET")
+        sx, sw, sy = x + 18, cw_ - 36, y + 96
+        segs = [("feat", "BUILD", T["mint"]), ("fix", "FIX", T["heat"][3]), ("refactor", "REFACTOR", T["heat"][2]),
+                ("upkeep", "UPKEEP", T["heat"][1]), ("other", "OTHER", T["line2"])]
+        cx_ = sx
+        for key, lbl, col in segs:
+            w = sw * kinds[key] / n
+            if w > 0:
+                d.add(f'<rect x="{cx_:.1f}" y="{sy}" width="{max(0, w - 2):.1f}" height="14" rx="2" fill="{col}"/>')
+            cx_ += w
+        for k, (key, lbl, col) in enumerate(segs):
+            lx, ly = sx + (k % 3) * 88, sy + 36 + (k // 3) * 18
+            d.add(f'<rect x="{lx}" y="{ly - 8}" width="8" height="8" rx="1" fill="{col}"/>')
+            d.text(lx + 13, ly, f"{lbl} {kinds[key] / n:.0%}", size=8.5, fill=T["smoke"], ls=.8)
+        if not ft:
+            r = "All fixes, no features. Respect."
+        elif fx >= ft:
+            r = f"{fx / ft:.1f} fixes for every feature."
+        else:
+            r = f"One fix for every {ft / max(fx, 1):.1f} features."
+        q = fx / ft if ft else 9
+        quip = ("Either very careful or very brave." if q < .25 else "Somebody has to clean up." if q > 1.2
+                else "A balanced diet.")
+        caption(x, y, [r, quip])
+    else:
+        verdict(x, y, "UNKNOWN")
+        caption(x, y, ["Commit search was unavailable."])
+
+    # 4. isotopes: languages by bytes in owned repositories
+    x, y = panel(3, "06.4", "ISOTOPES")
+    langs = [l for l in I["langs"] if l[1] >= .005][:4]
+    if langs:
+        top_, share = langs[0]
+        verdict(x, y, f"{share:.0%} {top_.upper()}", color=T["mint"])
+        tile = 56
+        for k, (name, sh) in enumerate(langs):
+            tx = x + 18 + k * (tile + 9)
+            element_tile(d, tx, y + 92, tile, f"{sh:.0%}", SYMBOLS.get(name, name[:2]), filled=(k == 0), sym_size=20)
+            d.text(tx + tile / 2, y + 92 + tile + 14, name, font="text", size=fit(name, "text", 10.5, tile), fill=T["dim"],
+                   anchor="middle")
+        caption(x, y, [f"of every byte in my {I['repos']} repos."])
+
+    # 5. stamina: longest streak and longest break
+    x, y = panel(4, "06.5", "STAMINA")
+    (cs, c0, c1), (bs, b0, b1) = streaks(days)
+    items = [(date.fromisoformat(k), v) for k, v in days.items()]
+    gap_best, g0, cur, gs = 0, None, 0, None
+    for dd, v in items:
+        if v == 0:
+            if cur == 0:
+                gs = dd
+            cur += 1
+            if cur > gap_best:
+                gap_best, g0 = cur, gs
+        else:
+            cur = 0
+    verdict(x, y, f"{bs} DAYS STRAIGHT")
+    # a strip of the year: each day a hairline, the longest streak in mint, the longest break bracketed
+    sx, sw, sy = x + 18, cw_ - 36, y + 104
+    step_ = sw / len(items)
+    for i, (dd, v) in enumerate(items):
+        if v > 0:
+            hot = b0 and b0 <= dd <= b1
+            d.add(f'<rect x="{sx + i * step_:.2f}" y="{sy}" width="{max(1, step_ * .8):.2f}" height="26" '
+                  f'fill="{T["mint"] if hot else T["heat"][2]}"/>')
+    d.add(f'<rect x="{sx}" y="{sy + 25.5}" width="{sw}" height="1" fill="{T["line2"]}"/>')
+    if gap_best and g0:
+        i0 = (g0 - items[0][0]).days
+        gx0, gx1 = sx + i0 * step_, sx + (i0 + gap_best) * step_
+        d.add(f'<path d="M{gx0:.1f} {sy + 34}v6H{gx1:.1f}v-6" fill="none" stroke="{T["smoke"]}"/>')
+        d.text((gx0 + gx1) / 2, sy + 54, f"{gap_best}-DAY BREAK", size=8.5, fill=T["smoke"], anchor="middle", ls=1)
+    caption(x, y, [f"Longest streak {fmt(b0)} — {fmt(b1)}.",
+                   f"Longest quiet spell: {gap_best} days. The lab reopened."])
+
+    # 6. specimen: how long on GitHub, and the word that keeps coming back
+    x, y = panel(5, "06.6", "SPECIMEN AGE")
+    age = (date.today() - I["created"]).days
+    years = age / 365.25
+    verdict(x, y, f"{years:.1f} YEARS IN THE LAB")
+    rows = [("SINCE", I["created"].strftime("%b %Y").upper()), ("REPOS", str(I["repos"])),
+            ("STARS", str(I["stars"])), ("FOLLOWERS", str(I["followers"]))]
+    for k, (a, b) in enumerate(rows):
+        lx, ly = x + 18 + (k % 2) * 132, y + 104 + (k // 2) * 22
+        d.text(lx, ly, a, size=8.5, fill=T["dim"], ls=1.2)
+        d.text(lx + 128 - 12, ly, b, font="mono-bold", size=10, fill=T["ink"], anchor="end")
+    if words:
+        fav, cnt = max(words.items(), key=lambda kv: kv[1])
+        caption(x, y, ["Word I commit most:", f"“{fav}”, {cnt} times. Clearly a theme."])
+    else:
+        caption(x, y, [f"{age:,} days of pushing code."])
+
+    d.add("</g>")
+    fig_foot(d, f"Readings from {n} public commits and {I['repos']} repositories", "sheet 06")
+    card_border(d)
+    return d.render()
+
+
 # ---- FOOTER ----------------------------------------------------------------
 
 def footer(T):
@@ -653,12 +988,13 @@ def main():
     if not USER and not DEMO:
         raise SystemExit("usage: generate.py <github-user> [--demo]")
     days = fetch_days()
+    info = fetch_insights()
     os.makedirs(OUT, exist_ok=True)
     count = 0
     for theme, T in THEMES.items():
         files = {
             "header": header(T), "stack": stack(T), "system": system(T),
-            "protocol": protocol(T), "activity": activity(T, days), "footer": footer(T),
+            "protocol": protocol(T), "activity": activity(T, days), "insights": insights(T, days, info), "footer": footer(T),
         }
         for key, label, primary in LINKS:
             files[f"btn-{key}"] = button(T, label, primary)

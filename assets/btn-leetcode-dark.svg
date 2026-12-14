@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="129" height="44" viewBox="0 0 129 44" role="img" aria-label="LeetCode">
+<title>LeetCode</title>
+<style>@font-face{font-family:pf-mono;src:url(data:font/woff2;base64,d09GMgABAAAAAAMkABAAAAAABfQAAALMAAI2BAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBxKBmA/U1RBVF4AVBEICoQIgyMBNgIkAxQLFAAEIAVyByAMBxtjBFFUL7YgvkiIx/CaShmUlGDdwGva2hJ/Z+Lhef/+c+1zzxMGFYCAegOrDVWxqQCWI9ZBn+5nbqZL5rd2gunXwZurNLH3Pp8PbJHUKFqkvQZOpzsPp+PxxId4T/fb0g864MzO+yA1CiixOMB0TsOjxj2EUqrs2DufBNqAJISqEGgaY5y49/5HF6nLUJaAhJ7iaqm5u2v9oT26QjDmx/r1uw6pIxAyBOt2td0uFTmtiLdVSK+mZXjEBscaV8edJBqcHd7g4bvxowkWFUNXTlEMxRwEpGnpAiaoCKEuYaQCU6SjW7cdCvwb87XoCVWjzJKQIsfbxBriZxR0JH1LgeHtvxCY7KKBGfDR7E601SXZBPd51BMWlSUmuIf4rPy7/L78svy8/FhwP0KUpR5CAwxHB+/gV0AGhZAEeGoiF8WESrvZrg7v1rvdVqWTN3Qqm3ai6189cyaKZ86ebb12+rTmM2ear56Snj7deu1stJ4+dapVqekpCzeX8Hqh0ppPqaMtAIkXFXLHVeoJe8mQr1y70oyOZt766omIZ062XjvO08cef+0Hgvq++eq3p3y34kIXVl/Fe9E/+2YezO/udYp+JG2q73idND1VbU+WME49L03CLkwxl7vhEmtHdQRY5Qe2GPadYZn94DbVM71p26RYEi96wSYNHvl4ikYeGYCDfPnhAZjd3WsUtQWp7oeQcxbsEtI9lGT2djJsw5j23Ahztgtd+cqfg38Hf75i9rfXmv/kfNfO8g1jrxn75JLs9aAkkK7PU5b+cXm9W/+rF8XfcPHEP4C/7hu8/k1XTuWKIVQlEHy1wfyhgPj/rRaC/6JIy6ywzCqbHLTMDb5CoBFf2uNT1WO7FRIq7laI3JB0SRlBW9ebS2APHfUn9TVNM7DZVoftst4BS2223VbbHPKQQ9bbZbuNBvbabb09CqDc7GoEr/wyyhc+zG8A) format('woff2')}text{font-kerning:normal}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs></defs>
+<rect x=".5" y=".5" width="128" height="43" rx="6" fill="#0A0F0B" stroke="#355041"/>
+<text x="20.0" y="27.5" font-family="pf-mono" font-size="12" fill="#E9EEE5" letter-spacing="2">LEETCODE</text>
+<path d="M101 27L110 18M103 18H110V25" fill="none" stroke="#4FD17F" stroke-width="1.6" stroke-linecap="square"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="44" viewBox="0 0 111 44" role="img" aria-label="Resume">
+<title>Resume</title>
+<style>@font-face{font-family:pf-mono;src:url(data:font/woff2;base64,d09GMgABAAAAAANAABAAAAAABZQAAALoAAI2BAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmA/U1RBVF4AVBEICoNQgwUBNgIkAxALEAAEIAVyByAMBxshBEC+BW8MUv2TIBgyVUIJ9aiKVmga9dHdxsAT+d2FYepvOJ7/Z79v+9z3/pgn0zptsllo2g2SVSKLFMhEkxCJn9UJiTbyw/7yfR3oETgzbwmObutyqGtzXFKoIpBdt0qiSNJQArAnX0X8jdXI/w+acS9JKjFnu+FAp5M73A4UJVqBxEEtD7gM2yq9DL1IjyX19pDS1Nb/AOawk/oRIWFjawfOqYvSibX4EMMyLbWFBjzBCUTZSQrkohc83fXOzWPErkBCN6uOnkAwBCgRHREMmKWC7DV3DgJFC08PCAass0Ad01h31kQIJD7QeVvjyKYO9a4A4JTN5wryoxag6Adh/IiTHQA/LRpqfh7R3GcCgVqvN1hEiOhTmIJhFfra7UkgwPULawBhQ/SYlg5FBUc2yRVAfkNT9eprBcyQ856q0JyvhZG4LW3o3qvWoiZdBgw9iYb633OxKJBE3HcyEL1gBP14i2+AFjQiSoS2wRjKUWrGBJ1g4jYm4fAzeAJDVqDEuUYf2v5s932EjtOw+QfKwtPG94+j2soKS9/k4FgxpqGYPnlIL83W5fu0rLmTdvFpJVsltzNEM8Sb0PSKNpQHc4mIjg+Z/uscfzt4Ki+zouYflQmO7oG9W8aCdfRDZzfV8X1Ibu2f+9TbKDWzE6YmaL6SZGAmFWimusgxIppHhYvu+7a1sGiqpr3TW8ffim9lJYsXJhqayysamkoX2eitrpySMeZ4SXtNQ01zVUlmdt3d1i7q9bdVFA7P5NbNxn0welZcW1lRXluSn5VTd29Xt4p6gu2VJWOOPMjoLn/EyhvnVZY3VVVWNFXmK9h8YQDcC9RmO6MXiWfYlf+r2Af4++d9wL/9/tU/p10NPQqEb2m3H/pEHxH4tNQojHPoNKnVOBD05spzZ3p23NYodOzApKVCGUHxEDBkZIh3QDY6/SVx0Kzr5+SWFGAVM8LJy80joU2CVYCXXb+wIKsQDHiifCCi/zHWKA==) format('woff2')}text{font-kerning:normal}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs></defs>
+<rect x=".5" y=".5" width="110" height="43" rx="6" fill="#0A0F0B" stroke="#355041"/>
+<text x="20.0" y="27.5" font-family="pf-mono" font-size="12" fill="#E9EEE5" letter-spacing="2">RESUME</text>
+<path d="M83 27L92 18M85 18H92V25" fill="none" stroke="#4FD17F" stroke-width="1.6" stroke-linecap="square"/>
+</svg>

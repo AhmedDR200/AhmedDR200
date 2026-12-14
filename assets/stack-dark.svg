@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="646" viewBox="0 0 1000 646" role="img" aria-label="The stack as a periodic table: TypeScript, JavaScript, Python; Node.js, NestJS, Express; PostgreSQL, MongoDB, SQLite, Prisma, Sequelize; Docker, Linux, Git, GitHub, Postman, Vercel; SOLID, Clean Architecture, Microservices, REST APIs, Design Patterns, System Design.">
+<title>The stack as a periodic table: TypeScript, JavaScript, Python; Node.js, NestJS, Express; PostgreSQL, MongoDB, SQLite, Prisma, Sequelize; Docker, Linux, Git, GitHub, Postman, Vercel; SOLID, Clean Architecture, Microservices, REST APIs, Design Patterns, System Design.</title>
+<style>@font-face{font-family:pf-text;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:pf-text-semi;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:pf-mono;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:pf-mono-bold;src:url(data:font/woff2;base64,d09GMgABAAAAAAWgABAAAAAACogAAAVHAAI2BAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIByEKAZgP1NUQVRMAGwRCAqJBIckATYCJAMsCywABCAFegcgDAcbaAgAHoNteykhSYrcVpM8bpf//LtZ574ECkkIFVWgZinUxysqjCuzZj6i+rUihvAA3C/fRZEcYFsBNbVWzjb9PIHhES+KDmiJV/0fAAtwvv1m/aINItE0UQoxHvj9Qz1pM9+WCY23rnFt0bSJeEkLdW2JkPdYLjBXgRj5u/guEEACAABDiBohgCBYKKqU19ZBgwfA5QIAAI881SqsUx51Wycgc/rUQ4vzNwbr+91jVsQOn5ZPXg5PDCDrXwtwKMCmBKVGo6gMOQlwu5SnASQKUiClvXVkoeq8SAa8T9FkuEpLqIusyQ30cAhigPYm0TgSb4E4WoIVM+LRee48ePJGOG40ZGoAH/rMVCU4FJLuEEIKEDu0bwKeQ1xDfgAQgNmoG3cbutJylH0YNUDFXSSTSm0belViDBhXPNY8AGmV2gCHmcmSLXHhqlbSgcyIRkCNAxfI0Oo+DrilYFRJj8hEbRc2N9wTxe4rA1qEePsABvF0RrbxjHIWVy1l3GhccIbT4Xy4he2CCljAmgDUPG9PHRhCJQADrYs52bW6BGCfcM0Ru/MSsEUpmU8KlmY3UHj8kAzOkLfEoge2g0NWAvDRp4kkPQjPHwOA4mwXwNoA+wLAISzkLjoZgIN8voU3XhPAkzsOEy5VOoMKVWo0XwGdsfyG67+Dq67Y5TOfemPkMumEri56APEBAIkAX6AiQPcAFEAyAOCQFjgLr8IUQwi74lbnI5wkREs6vacsBeHevCwHSD6yqNLxPTpV36j0loEEXfuHhrt3XLlC3PqrV0Xb5csQ7i4IO86B3Z4XbReJBBKx7tIlkUROIB2EsAgxJjKxVWxqFlrmn+NaxPpH3vF56L2gRrEpPMh8VxpsF4kLt6pxxx5av5dhk91Yt0ukxoNXyUSFN29AzamuToegyg2DYt8gX4povUkC6wzcS5HsEXbsatndSo0vvaWREJIbZpWcOhHdwQVaf5GGnU+ea2zIpTUNUYGiz18yoy6Rdv0eQsuN52+0ZyTnF7uS8pLR9PnheP4e/zH/K/njmP95xFpzMMOaloa0VPmQKadLKSrL6XzZvbxiwJTbWbbG1G80LjYWG5eaIw0aq1eN/fehkts1YELL5D7nfRPPq/tA7efquMZtsduebX91pe2ukvpS/Ji6fG7jtP10QFqx9vSEfQNlVS2SUhWDmTndSp6ygJexisoBwnD5qOmmIc9w07Q1Go+HWEJDjbd3yMS8m8+/+CVlbqJxWXrmrqzVsBT6RrMrLf3G7PbSMvOamsqH7jdMIylV3m/K7lKKFAtekuUVfQS+tBjrGxg2bjcVmbYbt6pHnm5cMFx360ZSUN0wr/xei4XVLyLLveXVVTVRW6LujVzAHIi8F58OT9zf/vKSghHfiPrwsP6IOpTW5loqFs1RYlKqhq1zL9QgKZUUkZQUqR4uAvve6eg8wwfJKe8bH1h8V/WoKb9TKTS0Nme+3WK5HVYXElIXFhpWFip6oU5AAodDE7p9+DjI538BavIeFP74itWFepl4yOkvXnwXRPoBsLm2dZosuNd1b2fJ4jzq+qs8vGNfKjED77R9ex674To7EIBl+Ip/Y37t1Bf8qeG4bwDg5uOLjwLA19WFO/8tcF7i7+XsADUGAAhGrwC/5+AcY7OAXK5C4Sa0aDJfpRa1/Jjlq2TDvfNfOmPZ5ah9qdMGACCAT+hjTHgf6vCOx2EAFQWHolowMrwbESCRlWpoBCr1kET+s9whSLVQv0GLjek2o1G/YYOGWCkmjelTxarbmGG9Fpo0rtsEDgDA1c8AILL+Y3JtPn8H) format('woff2')}text{font-kerning:normal}@media (prefers-reduced-motion:reduce){*{animation:none!important}}@keyframes tin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.t{animation:tin .6s cubic-bezier(.2,.7,.2,1) both}</style>
+<defs><clipPath id="sheet"><rect width="1000" height="646" rx="12"/></clipPath><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#132017" stroke-width="1"/></pattern><radialGradient id="fade" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="gridmask"><rect width="1000" height="646" fill="url(#fade)"/></mask></defs>
+<rect width="1000" height="646" rx="12" fill="#0A0F0B"/>
+<rect width="1000" height="646" fill="url(#grid)" mask="url(#gridmask)" clip-path="url(#sheet)"/>
+<text x="40.0" y="42.0" font-family="pf-mono" font-size="11.5" letter-spacing="2" xml:space="preserve"><tspan font-family="pf-mono-bold" fill="#4FD17F">FIG. 02</tspan><tspan font-family="pf-mono" fill="#E9EEE5">   THE PERIODIC TABLE OF MY STACK</tspan></text>
+<text x="960.0" y="42.0" font-family="pf-mono" font-size="10.5" fill="#8C9B8E" text-anchor="end" letter-spacing="1.6">23 ELEMENTS · 5 GROUPS</text>
+<line x1="40" y1="60.5" x2="960" y2="60.5" stroke="#22322A"/>
+<text x="40.0" y="126.0" font-family="pf-mono" font-size="9.5" fill="#5B6C5F" letter-spacing="1.8">GROUP 1</text>
+<text x="40.0" y="148.0" font-family="pf-text-semi" font-size="18" fill="#E9EEE5">Languages</text>
+<g class="t" style="animation-delay:0.05s">
+<rect x="214.5" y="88.5" width="87" height="87" rx="3" fill="#4FD17F" stroke="#4FD17F"/>
+<text x="221.0" y="102.0" font-family="pf-mono" font-size="9.7" fill="#07120B" opacity=".8">01</text>
+<text x="258.0" y="137.3" font-family="pf-text-semi" font-size="31.7" fill="#07120B" text-anchor="middle">Ts</text>
+<text x="258.0" y="165.0" font-family="pf-text" font-size="10.6" fill="#07120B" text-anchor="middle">TypeScript</text>
+</g>
+<g class="t" style="animation-delay:0.10s">
+<rect x="312.5" y="88.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="319.0" y="102.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">02</text>
+<text x="356.0" y="137.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Js</text>
+<text x="356.0" y="165.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">JavaScript</text>
+</g>
+<g class="t" style="animation-delay:0.15s">
+<rect x="410.5" y="88.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="417.0" y="102.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">03</text>
+<text x="454.0" y="137.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Py</text>
+<text x="454.0" y="165.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Python</text>
+</g>
+<text x="40.0" y="226.0" font-family="pf-mono" font-size="9.5" fill="#5B6C5F" letter-spacing="1.8">GROUP 2</text>
+<text x="40.0" y="248.0" font-family="pf-text-semi" font-size="18" fill="#E9EEE5">Backend</text>
+<g class="t" style="animation-delay:0.20s">
+<rect x="214.5" y="188.5" width="87" height="87" rx="3" fill="#4FD17F" stroke="#4FD17F"/>
+<text x="221.0" y="202.0" font-family="pf-mono" font-size="9.7" fill="#07120B" opacity=".8">04</text>
+<text x="258.0" y="237.3" font-family="pf-text-semi" font-size="31.7" fill="#07120B" text-anchor="middle">Nd</text>
+<text x="258.0" y="265.0" font-family="pf-text" font-size="10.6" fill="#07120B" text-anchor="middle">Node.js</text>
+</g>
+<g class="t" style="animation-delay:0.25s">
+<rect x="312.5" y="188.5" width="87" height="87" rx="3" fill="#4FD17F" stroke="#4FD17F"/>
+<text x="319.0" y="202.0" font-family="pf-mono" font-size="9.7" fill="#07120B" opacity=".8">05</text>
+<text x="356.0" y="237.3" font-family="pf-text-semi" font-size="31.7" fill="#07120B" text-anchor="middle">Ns</text>
+<text x="356.0" y="265.0" font-family="pf-text" font-size="10.6" fill="#07120B" text-anchor="middle">NestJS</text>
+</g>
+<g class="t" style="animation-delay:0.30s">
+<rect x="410.5" y="188.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="417.0" y="202.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">06</text>
+<text x="454.0" y="237.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Ex</text>
+<text x="454.0" y="265.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Express</text>
+</g>
+<text x="40.0" y="326.0" font-family="pf-mono" font-size="9.5" fill="#5B6C5F" letter-spacing="1.8">GROUP 3</text>
+<text x="40.0" y="348.0" font-family="pf-text-semi" font-size="18" fill="#E9EEE5">Data</text>
+<g class="t" style="animation-delay:0.35s">
+<rect x="214.5" y="288.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="221.0" y="302.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">07</text>
+<text x="258.0" y="337.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Pg</text>
+<text x="258.0" y="365.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">PostgreSQL</text>
+</g>
+<g class="t" style="animation-delay:0.40s">
+<rect x="312.5" y="288.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="319.0" y="302.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">08</text>
+<text x="356.0" y="337.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Mo</text>
+<text x="356.0" y="365.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">MongoDB</text>
+</g>
+<g class="t" style="animation-delay:0.45s">
+<rect x="410.5" y="288.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="417.0" y="302.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">09</text>
+<text x="454.0" y="337.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Sq</text>
+<text x="454.0" y="365.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">SQLite</text>
+</g>
+<g class="t" style="animation-delay:0.50s">
+<rect x="508.5" y="288.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="515.0" y="302.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">10</text>
+<text x="552.0" y="337.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Pr</text>
+<text x="552.0" y="365.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Prisma</text>
+</g>
+<g class="t" style="animation-delay:0.55s">
+<rect x="606.5" y="288.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="613.0" y="302.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">11</text>
+<text x="650.0" y="337.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Sz</text>
+<text x="650.0" y="365.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Sequelize</text>
+</g>
+<text x="40.0" y="426.0" font-family="pf-mono" font-size="9.5" fill="#5B6C5F" letter-spacing="1.8">GROUP 4</text>
+<text x="40.0" y="448.0" font-family="pf-text-semi" font-size="18" fill="#E9EEE5">Tooling</text>
+<g class="t" style="animation-delay:0.60s">
+<rect x="214.5" y="388.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="221.0" y="402.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">12</text>
+<text x="258.0" y="437.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Dk</text>
+<text x="258.0" y="465.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Docker</text>
+</g>
+<g class="t" style="animation-delay:0.65s">
+<rect x="312.5" y="388.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="319.0" y="402.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">13</text>
+<text x="356.0" y="437.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Lx</text>
+<text x="356.0" y="465.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Linux</text>
+</g>
+<g class="t" style="animation-delay:0.70s">
+<rect x="410.5" y="388.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="417.0" y="402.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">14</text>
+<text x="454.0" y="437.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Gt</text>
+<text x="454.0" y="465.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Git</text>
+</g>
+<g class="t" style="animation-delay:0.75s">
+<rect x="508.5" y="388.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="515.0" y="402.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">15</text>
+<text x="552.0" y="437.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Gh</text>
+<text x="552.0" y="465.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">GitHub</text>
+</g>
+<g class="t" style="animation-delay:0.80s">
+<rect x="606.5" y="388.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="613.0" y="402.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">16</text>
+<text x="650.0" y="437.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Pm</text>
+<text x="650.0" y="465.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Postman</text>
+</g>
+<g class="t" style="animation-delay:0.85s">
+<rect x="704.5" y="388.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="711.0" y="402.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">17</text>
+<text x="748.0" y="437.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Vc</text>
+<text x="748.0" y="465.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Vercel</text>
+</g>
+<text x="40.0" y="526.0" font-family="pf-mono" font-size="9.5" fill="#5B6C5F" letter-spacing="1.8">GROUP 5</text>
+<text x="40.0" y="548.0" font-family="pf-text-semi" font-size="18" fill="#E9EEE5">Principles</text>
+<g class="t" style="animation-delay:0.90s">
+<rect x="214.5" y="488.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="221.0" y="502.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">18</text>
+<text x="258.0" y="537.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">So</text>
+<text x="258.0" y="565.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">SOLID</text>
+</g>
+<g class="t" style="animation-delay:0.95s">
+<rect x="312.5" y="488.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="319.0" y="502.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">19</text>
+<text x="356.0" y="537.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Ca</text>
+<text x="356.0" y="565.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Clean Arch.</text>
+</g>
+<g class="t" style="animation-delay:1.00s">
+<rect x="410.5" y="488.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="417.0" y="502.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">20</text>
+<text x="454.0" y="537.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Ms</text>
+<text x="454.0" y="565.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Microservices</text>
+</g>
+<g class="t" style="animation-delay:1.05s">
+<rect x="508.5" y="488.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="515.0" y="502.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">21</text>
+<text x="552.0" y="537.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Ra</text>
+<text x="552.0" y="565.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">REST APIs</text>
+</g>
+<g class="t" style="animation-delay:1.10s">
+<rect x="606.5" y="488.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="613.0" y="502.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">22</text>
+<text x="650.0" y="537.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Dp</text>
+<text x="650.0" y="565.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">Design Patterns</text>
+</g>
+<g class="t" style="animation-delay:1.15s">
+<rect x="704.5" y="488.5" width="87" height="87" rx="3" fill="#0F1712" stroke="#355041"/>
+<text x="711.0" y="502.0" font-family="pf-mono" font-size="9.7" fill="#8C9B8E">23</text>
+<text x="748.0" y="537.3" font-family="pf-text-semi" font-size="31.7" fill="#E9EEE5" text-anchor="middle">Sd</text>
+<text x="748.0" y="565.0" font-family="pf-text" font-size="10.6" fill="#8C9B8E" text-anchor="middle">System Design</text>
+</g>
+<line x1="815.5" y1="88" x2="815.5" y2="576" stroke="#22322A"/>
+<text x="830.0" y="102.0" font-family="pf-mono-bold" font-size="10" fill="#4FD17F" letter-spacing="2">KEY</text>
+<rect x="830.5" y="116.5" width="15" height="15" rx="2" fill="#4FD17F" stroke="#4FD17F"/>
+<text x="856.0" y="128.0" font-family="pf-mono" font-size="10" fill="#E9EEE5" letter-spacing="1.6">CORE</text>
+<text x="856.0" y="144.0" font-family="pf-text" font-size="12" fill="#8C9B8E">daily drivers</text>
+<rect x="830.5" y="160.5" width="15" height="15" rx="2" fill="#0F1712" stroke="#355041"/>
+<text x="856.0" y="172.0" font-family="pf-mono" font-size="10" fill="#E9EEE5" letter-spacing="1.6">SUPPORTING</text>
+<text x="856.0" y="188.0" font-family="pf-text" font-size="12" fill="#8C9B8E">used in production</text>
+<text x="830.0" y="240.0" font-family="pf-mono" font-size="9.5" fill="#5B6C5F" letter-spacing="1.6">READING A TILE</text>
+<text x="830.0" y="264.0" font-family="pf-text" font-size="12" fill="#8C9B8E">No. — order on this sheet</text>
+<text x="830.0" y="284.0" font-family="pf-text" font-size="12" fill="#8C9B8E">Symbol — the shorthand</text>
+<text x="830.0" y="304.0" font-family="pf-text" font-size="12" fill="#8C9B8E">Name — the technology</text>
+<line x1="40" y1="601.5" x2="960" y2="601.5" stroke="#22322A"/>
+<text x="40.0" y="622.0" font-family="pf-mono" font-size="9.5" fill="#5B6C5F" letter-spacing="1.6">GROUPS ORDERED FROM LANGUAGE TO PRINCIPLE</text>
+<text x="960.0" y="622.0" font-family="pf-mono" font-size="9.5" fill="#5B6C5F" text-anchor="end" letter-spacing="1.6">AM / 95 · SHEET 02</text>
+<rect x=".5" y=".5" width="999" height="645" rx="11.5" fill="none" stroke="#22322A"/>
+</svg>

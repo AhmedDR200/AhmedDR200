@@ -6,7 +6,7 @@ on:
   workflow_dispatch:          # lets you run it manually from the Actions tab
   push:
     branches: [main]
-    paths: ["scripts/generate.py", "assets/portrait.txt"]
+    paths: ["scripts/generate.py", "fonts/**"]
 
 permissions:
   contents: write
@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install font tools
+        run: pip install fonttools brotli
       - name: Generate SVGs
         env:
           # Add a PAT named GH_STATS_TOKEN (scope: read:user) to count private contributions too.

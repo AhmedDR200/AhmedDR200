@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="44" viewBox="0 0 138 44" role="img" aria-label="Portfolio">
+<title>Portfolio</title>
+<style>@font-face{font-family:pf-mono;src:url(data:font/woff2;base64,d09GMgABAAAAAAM0ABAAAAAABiAAAALbAAI2BAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBxKBmA/U1RBVF4AZBEICoQcgyYBNgIkAxYLFgAEIAVyByAMBxt4BFFULyYBPgrHvYswxBbNVNpyaAOGSzktZzx8rX3vud2zNG+B1AcgtIAJSzIGAHVsykP5uM3vqbk9bZoocRvmEiVyRKrLdY5ISFaJZo0mkURi4HS8fcAN7IsP8dJ7XQrvBRtwFln0v2ZliQUUBxhl7qBs/pKZ20TlBQTaAUkILUKgNsQwsWbdlj1aVVAKIFAbY5bk09555eSdazo9gVgcJ09euaMVgVDpQKvejMj4/Codirc1kV5NB7CZhscxs0JFoo0Qhj+xaRV+MMKePPDySB6IKQhI49IdIzQJoVVCv4wx0v3zF+4ELt45eSW6hGaDTJKQooq3iWPET8jkp28wIKLdLyom5Bv00D9b2YFu3TJGWGejLXbYZU8pKLz9veXf8nX5snxePi2flI8F8ZgQpehCqEE/uvAOfgRUIAshpCTzBaqcY3V7c28n3tbV1trZ2WjqqE7hTWdyWEnCrInUiOHUQQRSNeCNarN07XyO/PByabx2OkkPjsd9r13AzBl59ZjTJ7TJKMVsXafcmFK0a0u/7yByiNUbKs/X9rR4eOhdO+DB1vHaGiFXSG1x+zJyn97jM0mp8k9ISJB8zD2Br8wj0YGMZygYekraWiB/j7yweADRpkmwOQm1RcOJN00DUOJqq5qT6FC7pAqNwqJQUlKJksQwGMTunzWneYKkRi1ItQm6LlnsSg0mucJglHYd7v9ceZLHjysttoyaPlFm6/yCoFwRaQ0SqVYvqvCVV/7wvD2bqsnfzHlN3zH9Nadn5w+dPXRHVcPzQXkgkOZVyl9HvX+8a8l/UM7/wF9/zt6Dv9d6Xv+JXx6rXh5AswSCn+xUH3jg/7d7COI7RTrgkOMuuu2AI46Y70sE6vjCNZ9oPrlfltBklSyqNkkne17QrjNa2YAuZNCP1K02zi5nnXfXFSfdst9ZF513wR0b3XHSFRedtst1V510TQbKWbMQuPaLKE8/qN4AAA==) format('woff2')}text{font-kerning:normal}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs></defs>
+<rect x=".5" y=".5" width="137" height="43" rx="6" fill="#1C8A4A" stroke="#1C8A4A"/>
+<text x="20.0" y="27.5" font-family="pf-mono" font-size="12" fill="#F4F6F0" letter-spacing="2">PORTFOLIO</text>
+<path d="M110 27L119 18M112 18H119V25" fill="none" stroke="#F4F6F0" stroke-width="1.6" stroke-linecap="square"/>
+</svg>

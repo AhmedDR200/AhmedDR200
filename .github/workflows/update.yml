@@ -23,7 +23,7 @@ jobs:
         run: pip install fonttools brotli
       - name: Generate SVGs
         env:
-          # Add a PAT named GH_STATS_TOKEN (scope: read:user) to count private contributions too.
+          # Optional: a classic PAT named GH_STATS_TOKEN (scopes: repo, read:user) splits private work by type.
           GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || github.token }}
         run: python scripts/generate.py "${{ github.repository_owner }}"
       - name: Commit changes

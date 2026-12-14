@@ -48,7 +48,7 @@
 <line x1="274.6" y1="347.4" x2="277.5" y2="348.1" stroke="#A7B5A2" stroke-width="4" stroke-linecap="round"/>
 <line x1="273.3" y1="350.5" x2="277.0" y2="352.6" stroke="#3FA968" stroke-width="4" stroke-linecap="round"/>
 <line x1="271.2" y1="353.2" x2="273.3" y2="355.3" stroke="#A7B5A2" stroke-width="4" stroke-linecap="round"/>
-<line x1="268.5" y1="355.3" x2="271.3" y2="360.1" stroke="#3FA968" stroke-width="4" stroke-linecap="round"/>
+<line x1="268.5" y1="355.3" x2="271.4" y2="360.4" stroke="#3FA968" stroke-width="4" stroke-linecap="round"/>
 <line x1="265.4" y1="356.6" x2="266.9" y2="362.2" stroke="#3FA968" stroke-width="4" stroke-linecap="round"/>
 <line x1="262.0" y1="357.0" x2="262.0" y2="367.7" stroke="#3FA968" stroke-width="4" stroke-linecap="round"/>
 <line x1="258.6" y1="356.6" x2="252.4" y2="379.9" stroke="#3FA968" stroke-width="4" stroke-linecap="round"/>
@@ -96,9 +96,9 @@
 <text x="682.0" y="266.0" font-family="pf-display" font-size="30" fill="#0E1510">THE BUILDER</text>
 <rect x="682.0" y="292" width="33.9" height="14" rx="2" fill="#1C8A4A"/>
 <rect x="717.9" y="292" width="0.0" height="14" rx="2" fill="#3FA968"/>
-<rect x="719.2" y="292" width="2.7" height="14" rx="2" fill="#82CB9C"/>
-<rect x="723.9" y="292" width="86.8" height="14" rx="2" fill="#BCE3C9"/>
-<rect x="812.7" y="292" width="127.3" height="14" rx="2" fill="#A7B5A2"/>
+<rect x="719.2" y="292" width="2.6" height="14" rx="2" fill="#82CB9C"/>
+<rect x="723.8" y="292" width="86.7" height="14" rx="2" fill="#BCE3C9"/>
+<rect x="812.5" y="292" width="127.5" height="14" rx="2" fill="#A7B5A2"/>
 <rect x="682" y="320" width="8" height="8" rx="1" fill="#1C8A4A"/>
 <text x="695.0" y="328.0" font-family="pf-mono" font-size="8.5" fill="#56655A" letter-spacing="0.8">BUILD 14%</text>
 <rect x="770" y="320" width="8" height="8" rx="1" fill="#3FA968"/>
@@ -226,7 +226,7 @@
 <text x="682.0" y="656.0" font-family="pf-text" font-size="12.5" fill="#56655A">“setup”, 67 times. Clearly a theme.</text>
 </g>
 <line x1="40" y1="695.5" x2="960" y2="695.5" stroke="#CBD4C6"/>
-<text x="40.0" y="716.0" font-family="pf-mono" font-size="9.5" fill="#8B988D" letter-spacing="1.6">READINGS FROM 782 PUBLIC COMMITS AND 47 REPOSITORIES</text>
+<text x="40.0" y="716.0" font-family="pf-mono" font-size="9.5" fill="#8B988D" letter-spacing="1.6">READINGS FROM 783 PUBLIC COMMITS AND 47 REPOSITORIES</text>
 <text x="960.0" y="716.0" font-family="pf-mono" font-size="9.5" fill="#8B988D" text-anchor="end" letter-spacing="1.6">SHEET 06</text>
 <rect x=".5" y=".5" width="999" height="739" rx="11.5" fill="none" stroke="#CBD4C6"/>
 </svg>

@@ -667,13 +667,16 @@ def fetch_insights():
                                  {"Authorization": f"bearer {token}", "Content-Type": "application/json"})
     u = json.load(urllib.request.urlopen(req))["data"]["user"]
     c = u["contributionsCollection"]
-    # Private work: what the token cannot see (restricted) plus what it can, summed per private repo.
-    # Only the total is drawn; no private repository is named.
-    private = c["restrictedContributionsCount"] + sum(
-        r["contributions"]["totalCount"]
-        for key in ("commitContributionsByRepository", "pullRequestContributionsByRepository",
-                    "issueContributionsByRepository", "pullRequestReviewContributionsByRepository")
-        for r in c[key] if r["repository"]["isPrivate"])
+    # Private work = everything counted minus what was counted in public repos. This holds for any token:
+    # one that cannot see private work reports it as restricted; one with read:user counts it in the totals
+    # but does not list those repos. Only the sum is drawn; no private repository is named.
+    counted = c["restrictedContributionsCount"] + c["totalCommitContributions"] + \
+        c["totalPullRequestContributions"] + c["totalIssueContributions"] + c["totalPullRequestReviewContributions"]
+    public = sum(r["contributions"]["totalCount"]
+                 for key in ("commitContributionsByRepository", "pullRequestContributionsByRepository",
+                             "issueContributionsByRepository", "pullRequestReviewContributionsByRepository")
+                 for r in c[key] if not r["repository"]["isPrivate"])
+    private = max(0, counted - public)
     sizes, stars = {}, 0
     for r in u["repositories"]["nodes"]:
         stars += r["stargazerCount"]

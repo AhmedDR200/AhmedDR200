@@ -618,6 +618,10 @@ query($login:String!){
       totalCommitContributions totalPullRequestContributions
       totalPullRequestReviewContributions totalIssueContributions
       restrictedContributionsCount
+      commitContributionsByRepository(maxRepositories:100){ repository{ isPrivate } contributions{ totalCount } }
+      pullRequestContributionsByRepository(maxRepositories:100){ repository{ isPrivate } contributions{ totalCount } }
+      issueContributionsByRepository(maxRepositories:100){ repository{ isPrivate } contributions{ totalCount } }
+      pullRequestReviewContributionsByRepository(maxRepositories:100){ repository{ isPrivate } contributions{ totalCount } }
     }
   }
 }"""
@@ -663,6 +667,13 @@ def fetch_insights():
                                  {"Authorization": f"bearer {token}", "Content-Type": "application/json"})
     u = json.load(urllib.request.urlopen(req))["data"]["user"]
     c = u["contributionsCollection"]
+    # Private work: what the token cannot see (restricted) plus what it can, summed per private repo.
+    # Only the total is drawn; no private repository is named.
+    private = c["restrictedContributionsCount"] + sum(
+        r["contributions"]["totalCount"]
+        for key in ("commitContributionsByRepository", "pullRequestContributionsByRepository",
+                    "issueContributionsByRepository", "pullRequestReviewContributionsByRepository")
+        for r in c[key] if r["repository"]["isPrivate"])
     sizes, stars = {}, 0
     for r in u["repositories"]["nodes"]:
         stars += r["stargazerCount"]
@@ -686,7 +697,7 @@ def fetch_insights():
                 repos=u["repositories"]["totalCount"], stars=stars, langs=langs,
                 counts=dict(commits=c["totalCommitContributions"], prs=c["totalPullRequestContributions"],
                             reviews=c["totalPullRequestReviewContributions"], issues=c["totalIssueContributions"],
-                            private=c["restrictedContributionsCount"]), commits=commits)
+                            private=private), commits=commits)
 
 
 KINDS = [  # checked in order; the first group with a word in the message wins
@@ -730,7 +741,7 @@ def insights(T, days, I):
 
     # counters
     c = I["counts"]
-    stats = [("COMMITS", c["commits"], "public, this year"), ("PULL REQUESTS", c["prs"], "opened"),
+    stats = [("COMMITS", c["commits"], "this year"), ("PULL REQUESTS", c["prs"], "opened"),
              ("REVIEWS", c["reviews"], "given"), ("ISSUES", c["issues"], "filed"),
              ("CLASSIFIED", c["private"], "in private repos")]
     colw = (W - 80) / len(stats)

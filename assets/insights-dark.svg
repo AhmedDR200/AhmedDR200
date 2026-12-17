@@ -140,45 +140,46 @@
 <text x="370.0" y="472.0" font-family="pf-mono" font-size="9.5" fill="#8C9B8E" letter-spacing="1.8">STAMINA</text>
 <text x="630.0" y="472.0" font-family="pf-mono-bold" font-size="9.5" fill="#4FD17F" text-anchor="end" letter-spacing="1">06.5</text>
 <text x="370.0" y="514.0" font-family="pf-display" font-size="30" fill="#E9EEE5">26 DAYS STRAIGHT</text>
+<rect x="378.55" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="379.26" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="379.97" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="423.42" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="461.89" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="470.44" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="422.71" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="461.18" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="469.73" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="570.16" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="570.88" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="571.59" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="572.30" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="573.01" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="573.73" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="574.44" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="575.15" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="577.29" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="576.58" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="578.00" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="578.71" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="579.42" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="580.14" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="580.85" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="581.56" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="582.27" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="582.99" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="587.26" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="587.97" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="588.68" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="591.53" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="592.96" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="590.82" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="592.25" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="595.10" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="595.81" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="596.52" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="597.23" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="597.95" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="598.66" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="599.37" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="600.08" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="600.79" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="601.51" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="602.22" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="605.07" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="604.36" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="605.78" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="606.49" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="607.21" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="607.92" y="548" width="1.00" height="26" fill="#1F6A3D"/>
 <rect x="608.63" y="548" width="1.00" height="26" fill="#1F6A3D"/>
-<rect x="609.34" y="548" width="1.00" height="26" fill="#1F6A3D"/>
+<rect x="610.77" y="548" width="1.00" height="26" fill="#4FD17F"/>
 <rect x="611.48" y="548" width="1.00" height="26" fill="#4FD17F"/>
 <rect x="612.19" y="548" width="1.00" height="26" fill="#4FD17F"/>
 <rect x="612.90" y="548" width="1.00" height="26" fill="#4FD17F"/>
@@ -204,10 +205,9 @@
 <rect x="627.15" y="548" width="1.00" height="26" fill="#4FD17F"/>
 <rect x="627.86" y="548" width="1.00" height="26" fill="#4FD17F"/>
 <rect x="628.58" y="548" width="1.00" height="26" fill="#4FD17F"/>
-<rect x="629.29" y="548" width="1.00" height="26" fill="#4FD17F"/>
 <rect x="370" y="573.5" width="260" height="1" fill="#355041"/>
-<path d="M471.2 582v6H570.9v-6" fill="none" stroke="#8C9B8E"/>
-<text x="521.0" y="602.0" font-family="pf-mono" font-size="8.5" fill="#8C9B8E" text-anchor="middle" letter-spacing="1">140-DAY BREAK</text>
+<path d="M470.4 582v6H570.2v-6" fill="none" stroke="#8C9B8E"/>
+<text x="520.3" y="602.0" font-family="pf-mono" font-size="8.5" fill="#8C9B8E" text-anchor="middle" letter-spacing="1">140-DAY BREAK</text>
 <text x="370.0" y="639.0" font-family="pf-text" font-size="12.5" fill="#8C9B8E">Longest streak NOV 21 — DEC 16.</text>
 <text x="370.0" y="656.0" font-family="pf-text" font-size="12.5" fill="#8C9B8E">Longest quiet spell: 140 days. The lab reopened.</text>
 </g>

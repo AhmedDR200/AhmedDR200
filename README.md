@@ -1,7 +1,7 @@
 <a href="https://magdy.digital">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" width="100%" alt="Ahmed Magdy. Backend Engineer and API architect. TypeScript, Node.js, NestJS.">
+    <img src="assets/header-light.svg" width="100%" alt="Ahmed Magdy. Backend Engineer and API architect. TypeScript, Node.js, NestJS. A sunset loading screen with a game HUD.">
   </picture>
 </a>
 
@@ -19,40 +19,36 @@ I build backend systems that stay reliable as they grow: **API design, database 
 
 Software Engineering, Mansoura University. Based in Egypt. I work mostly in **TypeScript, Node.js and NestJS**, and I'm most interested in system design, distributed systems, database optimization and developer experience.
 
-| Focus | In practice |
-| :-- | :-- |
-| **Backend engineering** | REST APIs, business logic, modular architecture |
-| **System design** | Scalability, distributed systems, reliability |
-| **Databases** | Data modeling, indexing, query optimization |
-| **Architecture** | Clean Architecture, SOLID, design patterns |
-| **Security** | Authentication, authorization, secure APIs |
-| **Infrastructure** | Docker, CI/CD, cloud deployment |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wanted-dark.svg">
+  <img src="assets/wanted-light.svg" width="100%" alt="Wanted level, six stars for six focus areas. Backend engineering: REST APIs, business logic, modular architecture. System design: scalability, distributed systems, reliability. Databases: data modeling, indexing, query optimization. Architecture: Clean Architecture, SOLID, design patterns. Security: authentication, authorization, secure APIs. Infrastructure: Docker, CI/CD, cloud deployment.">
+</picture>
 
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="The stack as a periodic table. Core: TypeScript, Node.js, NestJS. Also JavaScript, Python, Express, PostgreSQL, MongoDB, SQLite, Prisma, Sequelize, Docker, Linux, Git, GitHub, Postman, Vercel. Principles: SOLID, Clean Architecture, Microservices, REST APIs, Design Patterns, System Design.">
+  <img src="assets/stack-light.svg" width="100%" alt="The stack as a weapon loadout. Equipped: TypeScript, Node.js, NestJS. Also JavaScript, Python, Express, PostgreSQL, MongoDB, SQLite, Prisma, Sequelize, Docker, Linux, Git, GitHub, Postman, Vercel. Perks: SOLID, Clean Architecture, Microservices, REST APIs, Design Patterns, System Design.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/system-dark.svg">
-  <img src="assets/system-light.svg" width="100%" alt="How I think about systems: client, API gateway, authentication, services; services use a cache and a database, and hand slow work to a message queue processed by background workers.">
+  <img src="assets/system-light.svg" width="100%" alt="How I think about systems, as a city map: client, API gateway, authentication, services; services use a cache and a database, and hand slow work to a message queue processed by background workers.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/protocol-dark.svg">
-  <img src="assets/protocol-light.svg" width="100%" alt="Protocol: understand the problem, define the requirements, design the architecture, build the simplest reliable solution, test and optimize, deploy, monitor and iterate.">
+  <img src="assets/protocol-light.svg" width="100%" alt="Protocol, as story missions: understand the problem, define the requirements, design the architecture, build the simplest reliable solution, test and optimize, deploy, monitor and iterate. Mission passed, then back to the first.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="GitHub activity over the last 365 days, updated daily.">
+  <img src="assets/activity-light.svg" width="100%" alt="GitHub activity over the last 365 days as gang territory, updated daily.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/insights-dark.svg">
-  <img src="assets/insights-light.svg" width="100%" alt="Field notes: commits, pull requests, reviews, issues and private contributions this year; chronotype from commit hours; favorite weekday; what commits are made of; languages by share; longest streak and longest break; years on GitHub and the word I commit most.">
+  <img src="assets/insights-light.svg" width="100%" alt="Field notes as a game stats screen: commits, pull requests, reviews, issues and private contributions this year; chronotype from commit hours; favorite weekday; what commits are made of; languages by share; longest streak and longest break; years on GitHub and the word I commit most.">
 </picture>
 
 ### Let's connect
@@ -66,4 +62,4 @@ Interested in backend engineering, software architecture, technical collaboratio
   </picture>
 </a>
 
-<sub>Every figure on this page is drawn by <a href="scripts/generate.py">scripts/generate.py</a> and redrawn daily by a GitHub Action. Fonts: Anton, Archivo, JetBrains Mono and Rakkas (SIL Open Font License).</sub>
+<sub>Every figure on this page is drawn by <a href="scripts/generate.py">scripts/generate.py</a> and redrawn daily by a GitHub Action. Fonts: Anton, Archivo, JetBrains Mono, Grenze Gotisch and Rakkas (SIL Open Font License).</sub>

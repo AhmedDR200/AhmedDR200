@@ -85,7 +85,7 @@
 <text x="607.0" y="712.0" font-family="pf-mono-bold" font-size="10" fill="#8C8476" text-anchor="middle">S</text>
 <rect class="gy" style="animation-delay:0.45s" x="643.7" y="624.3" width="38" height="69.7" fill="#E5762A"/>
 <text x="662.7" y="712.0" font-family="pf-mono-bold" font-size="10" fill="#8C8476" text-anchor="middle">M</text>
-<rect class="gy" style="animation-delay:0.50s" x="699.3" y="623.9" width="38" height="70.1" fill="#E5762A"/>
+<rect class="gy" style="animation-delay:0.50s" x="699.3" y="624.3" width="38" height="69.7" fill="#E5762A"/>
 <text x="718.3" y="712.0" font-family="pf-mono-bold" font-size="10" fill="#8C8476" text-anchor="middle">T</text>
 <rect class="gy" style="animation-delay:0.55s" x="755.0" y="612.0" width="38" height="82.0" fill="#F3C14B"/>
 <text x="774.0" y="712.0" font-family="pf-mono-bold" font-size="10" fill="#8C8476" text-anchor="middle">W</text>
